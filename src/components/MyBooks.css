@@ -1,0 +1,24 @@
+.card {
+  height: 35rem;
+}
+
+.card-img-top {
+  height: 60%;
+}
+
+#allertbtn {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.card-title.h5 {
+  height: auto;
+
+  display: -webkit-box;
+  -webkit-line-clamp: 2; /* Numero di righe desiderato */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+
+  min-height: 2em; /* assicura che anche titoli da 1 riga occupino lo spazio di 2 */
+}
